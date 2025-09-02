@@ -1,1 +1,14 @@
 /* You can add global styles to this file, and also import other style files */
+:root {
+  --primary-color: #1d1d1f;
+  --secondary-color: #ff5722;
+  --text-color: #fff;
+}
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--primary-color);
+  background-image: url(../Title_Page-removebg-preview.png);
+  background-repeat: no-repeat;
+  background-size: 120%;
+}
